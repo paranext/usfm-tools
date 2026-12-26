@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { afterAll, beforeEach, expect, MockInstance, test, vi } from 'vitest';
+import { afterEach, beforeEach, expect, MockInstance, test, vi } from 'vitest';
 import { MarkersMap } from './markers-map.model.template';
 import { transformUsxSchemaToMarkersMap } from './markers-map.util';
 
@@ -95,7 +95,7 @@ beforeEach(() => {
   });
 });
 
-afterAll(() => {
+afterEach(() => {
   consoleMock.mockRestore();
 });
 

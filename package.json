@@ -33,7 +33,7 @@
     "tsx": "^4.20.5",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.32.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   },
   "repository": {
     "type": "git",
@@ -44,5 +44,10 @@
   "bugs": {
     "url": "https://github.com/paranext/usfm-tools/issues"
   },
-  "homepage": "https://github.com/paranext/usfm-tools#readme"
+  "homepage": "https://github.com/paranext/usfm-tools#readme",
+  "overrides": {
+    "@typescript-eslint/typescript-estree@6": {
+      "minimatch": "^9.0.7"
+    }
+  }
 }
